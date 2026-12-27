@@ -34,7 +34,12 @@ The interesting part is everything happening around these records: who can modif
 
 ### Functionalities to implement
 
-there's going to be eight modules.
+there's going to be eight modules. \
+
+but the important thing: alongside of implementing the features and building a
+project it is necessary to craete and run tests. learn what is a ci/cd, 
+pytest and django tests.
+
 
 **Module 1** — User accounts and authentication \
 
@@ -59,6 +64,7 @@ Additional functionality: \
 to learn: Django authentication, custom user model considerations, forms, authentication decorators/mixins, and object-level access restrictions. also learn custom authentication; jwt authentication.
 
 I'd recommend deciding whether to use a custom user model before starting migrations. It's easier to make that decision now than to change it later.
+
 
 **Module 2** — Teams and memberships \
 
@@ -104,6 +110,7 @@ Rules to implement: \
 5. A user cannot assign someone to a project if that person doesn't belong to the team.
 
 to learn: Many-to-many relationships, through models, role-based permissions, queryset filtering, and authorization. \
+
 
 **Module 3** — Projects \
 
@@ -156,6 +163,7 @@ You can also give project members roles: \
 - Viewer
 
 For the initial version, you can reuse the team roles and introduce project-specific roles later. \
+
 
 **Module 4** — Tasks \
 
@@ -224,6 +232,7 @@ These rules should be enforced on the server, not just through HTML forms. \
 
 to learn: Model validation, custom form validation, relationships, queryset restrictions, permissions, and business logic. \
 
+
 **Module 5** — Comments and discussions \
 
 Essential \
@@ -263,6 +272,7 @@ Today, 11:15
 Great! Please also check password validation before marking this as complete.
 
 to learn: Foreign keys, ownership checks, related objects, and handling user-generated content. \
+
 
 **Module 6** — Task dependencies \
 
@@ -363,6 +373,7 @@ Implement an in-app notification system: \
 don't need email notifications or real-time WebSockets initially. Store notifications in the database and display them in the interface. but have to learn it in the future. \
 
 to learn: Event-driven thinking, model relationships, query optimization, and eventually background jobs. \
+
 
 **Module 8** — Dashboard, search, filtering, and statistics \
 
