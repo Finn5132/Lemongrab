@@ -1,7 +1,8 @@
 from django.contrib.auth.forms import AuthenticationForm
+from django.contrib.auth.models import User
 from django.contrib.auth.decorators import login_required
 from django.contrib.auth import login, logout
-from django.shortcuts import render, redirect
+from django.shortcuts import render, redirect, get_object_or_404
 from django.contrib import messages
 
 from .forms import SignupForm
@@ -47,6 +48,9 @@ def logout_view(request):
 
 def profile_view(request, user_url):
 	template_name = "users/profile.html"
+	user = get_object_or_404(User, pk=user_url)
 
-	context = {}
+	context = {
+		"user": user
+	}
 	return render(request, template_name, context)

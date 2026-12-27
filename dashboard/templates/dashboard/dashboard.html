@@ -23,8 +23,17 @@
 			</ul>
 		</aside>
 		<content class="content">
-			<h1>Dashboard</h1>
-			<a href="{% url 'index' %}">Go back</a>
+			<div class="title">
+				<h1>Dashboard</h1>
+				<a href="{% url 'index' %}">Go back</a>
+			</div>
+			<div class="teams">
+				<h2 class="sign">Teams</h2>
+				{% for team in teams %}
+					<h4>{{team.name}}</h4>
+					<p>{{team.created_at}}</p>
+				{% endfor %}
+			</div>
 		</content>
 	</main>
 </body>
