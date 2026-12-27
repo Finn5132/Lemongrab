@@ -1,0 +1,31 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Dashboard</title>
+	<link rel="stylesheet" href="{% static 'dashboard/dashboard.css' %}">
+</head>
+<body>
+	<main>
+		<aside class="sidebar">
+			<div class="user">
+				<a href="#">
+					<h4>{{user.username}}</h4>
+					<p>{{user.email}}</p>
+				</a>
+			</div>
+			<ul class="options">
+				<a href="#" class="option"><li>Item A</li></a>
+				<a href="#" class="option"><li>Item B</li></a>
+				<a href="#" class="option"><li>Item C</li></a>
+			</ul>
+		</aside>
+		<content class="content">
+			<h1>Dashboard</h1>
+			<a href="{% url 'index' %}">Go back</a>
+		</content>
+	</main>
+</body>
+</html>
