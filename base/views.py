@@ -1,6 +1,12 @@
 from django.shortcuts import render
+from django.views import View
 
 
-def index_view(request):
+class IndexView(View):
 	template_name = "base/index.html"
-	return render(request, template_name)
+
+	def get(self, request):
+		return render(request, self.template_name)
+
+	# def post(self, request, *args, **kwargs):
+	# 	pass
